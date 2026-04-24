@@ -246,4 +246,3 @@ with tab3:
 
     st.info("A temperaturas superiores (>800°C) se obtendría Óxido de Calcio:")
     st.latex(r"CaCO_{3(s)} \xrightarrow{>800^{\circ}C} CaO_{(s)} + CO_{2(g)} \uparrow") 
-    #cd "C:\Users\SORIANO\Desktop\UNMSM\VACACIONES-U\PYTHON" 
